@@ -17,11 +17,6 @@ Motion design / music production / software development.
 
 <p><img src="https://skillicons.dev/icons?i=ts,js,python,rust,c,react,threejs,nodejs,vite,cloudflare,git,github,ae,ai,blender&perline=15&theme=dark" height="24" alt="Languages, development and creative tools" /> <img src="./assets/touchdesigner.svg" width="24" height="24" alt="TouchDesigner" /> <img src="./assets/fender-studio-pro.svg" width="24" height="24" alt="Fender Studio Pro" /></p>
 
-**Projects**
-
-- [Atelier Integral Website](https://github.com/ouvx/atelier-integral-web) · Portfolio site
-- [Integral Shorts Crosspost](https://github.com/ouvx/Integral-shorts-crosspost) · Short-video publishing
-
 **Contributions**
 
 <picture>
